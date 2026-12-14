@@ -1,0 +1,11 @@
+# Chispatrónica ⚡ — código y piezas de los proyectos
+
+Electrónica, ESP32 y casa inteligente explicadas en 30 segundos, con Chispa. Aquí está el código completo de cada proyecto de los videos, con conexiones y lista de piezas.
+
+| Proyecto | Video | Código |
+|---|---|---|
+| Esfera navideña con cuenta regresiva (ESP32 + GC9A01) | 10-dic-2026 | [esfera-navidad](esfera-navidad/) |
+
+Síguenos: [TikTok](https://www.tiktok.com/@chispatronica) · [YouTube](https://youtube.com/@chispatronica)
+
+Licencia MIT: úsalo, cámbialo y compártelo.
