@@ -5,6 +5,7 @@ Electrónica, ESP32 y casa inteligente explicadas en 30 segundos, con Chispa. Aq
 | Proyecto | Video | Código |
 |---|---|---|
 | Esfera navideña con cuenta regresiva (ESP32 + GC9A01) | 10-dic-2026 | [esfera-navidad](esfera-navidad/) |
+| Termómetro para la pierna de Nochebuena (ESP32 + MAX6675 + Telegram) | 15-dic-2026 | [termometro-pierna](termometro-pierna/) |
 
 Síguenos: [TikTok](https://www.tiktok.com/@chispatronica) · [YouTube](https://youtube.com/@chispatronica)
 
