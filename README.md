@@ -10,6 +10,7 @@ Electrónica, ESP32 y casa inteligente explicadas en 30 segundos, con Chispa. Aq
 | El río del nacimiento con agua de verdad (ESP32 + PIR + mini bomba de 5 V) | 18-dic-2026 | [rio-nacimiento](rio-nacimiento/) |
 | Luces que bailan con la música (ESP32 + micrófono MAX9814 + tira WS2812B) | 19-dic-2026 | [luces-musica](luces-musica/) |
 | Atrapa a Santa (o a los Reyes): ESP32-CAM + sensor de movimiento PIR | 21-dic-2026 | [atrapa-a-santa](atrapa-a-santa/) |
+| Caja que grita (Día de los Inocentes): ESP32 + fotorresistencia + DFPlayer Mini | 22-dic-2026 | [caja-que-grita](caja-que-grita/) |
 
 Síguenos: [TikTok](https://www.tiktok.com/@chispatronica) · [YouTube](https://youtube.com/@chispatronica)
 
