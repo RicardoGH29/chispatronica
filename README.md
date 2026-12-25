@@ -11,6 +11,7 @@ Electrónica, ESP32 y casa inteligente explicadas en 30 segundos, con Chispa. Aq
 | Luces que bailan con la música (ESP32 + micrófono MAX9814 + tira WS2812B) | 19-dic-2026 | [luces-musica](luces-musica/) |
 | Atrapa a Santa (o a los Reyes): ESP32-CAM + sensor de movimiento PIR | 21-dic-2026 | [atrapa-a-santa](atrapa-a-santa/) |
 | Caja que grita (Día de los Inocentes): ESP32 + fotorresistencia + DFPlayer Mini | 22-dic-2026 | [caja-que-grita](caja-que-grita/) |
+| Las 12 campanadas a la hora exacta (ESP32 + NTP + buzzer) | 25-dic-2026 | [campanadas-ano-nuevo](campanadas-ano-nuevo/) |
 
 Síguenos: [TikTok](https://www.tiktok.com/@chispatronica) · [YouTube](https://youtube.com/@chispatronica)
 
