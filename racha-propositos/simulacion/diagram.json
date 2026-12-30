@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "author": "Chispatrónica",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-neopixel-matrix", "id": "tira", "top": -120, "left": -150, "attrs": { "rows": "1", "cols": "31" } },
+    { "type": "wokwi-pushbutton", "id": "btn", "top": 60, "left": 170, "attrs": { "color": "green", "label": "¡Cumplí!" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 150, "left": 170, "attrs": { "volume": "0.3" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "tira:DIN", "esp:13", "green", [] ],
+    [ "tira:VCC", "esp:5V", "red", [] ],
+    [ "tira:GND", "esp:GND.1", "black", [] ],
+    [ "btn:1.l", "esp:14", "blue", [] ],
+    [ "btn:2.l", "esp:GND.2", "black", [] ],
+    [ "bz1:2", "esp:25", "orange", [] ],
+    [ "bz1:1", "esp:GND.3", "black", [] ]
+  ],
+  "dependencies": {}
+}
