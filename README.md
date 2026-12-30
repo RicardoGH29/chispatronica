@@ -13,6 +13,7 @@ Electrónica, ESP32 y casa inteligente explicadas en 30 segundos, con Chispa. Aq
 | Caja que grita (Día de los Inocentes): ESP32 + fotorresistencia + DFPlayer Mini | 22-dic-2026 | [caja-que-grita](caja-que-grita/) |
 | Las 12 campanadas a la hora exacta (ESP32 + NTP + buzzer) | 25-dic-2026 | [campanadas-ano-nuevo](campanadas-ano-nuevo/) |
 | Mouse fantasma: broma de Inocentes con ESP32 como mouse Bluetooth | 26-dic-2026 | [mouse-fantasma](mouse-fantasma/) |
+| Racha de propósitos de Año Nuevo: ESP32 + tira WS2812B + botón | 29-dic-2026 | [racha-propositos](racha-propositos/) |
 
 Síguenos: [TikTok](https://www.tiktok.com/@chispatronica) · [YouTube](https://youtube.com/@chispatronica)
 
