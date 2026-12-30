@@ -1,6 +1,6 @@
 # Racha de propósitos de Año Nuevo 🟩🟥
 
-El 90% de los propósitos se muere en enero. Este tablero le pone un jefe al tuyo: una tira de **31 LEDs** (uno por día del mes), un **botón** y un **ESP32**.
+La mayoría de los propósitos se muere en enero. Este tablero le pone un jefe al tuyo: una tira de **31 LEDs** (uno por día del mes), un **botón** y un **ESP32**.
 
 - Picas el botón el día que cumpliste (gym, leer, no refresco, lo que sea) → ese LED se pone **verde**.
 - Si un día pasó y no picaste → se queda **rojo**. Sin perdón.
